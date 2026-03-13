@@ -1,0 +1,30 @@
+﻿<Window x:Class="DynamicChanges.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Dynamic Changes" Height="400" Width="600"
+        Name="MainWin">
+
+    <StackPanel Margin="10">
+
+        <TextBlock Text="Ширина окна"/>
+        <Slider Name="WidthSlider" Minimum="300" Maximum="1000"
+                ValueChanged="WidthSlider_ValueChanged"/>
+
+        <TextBlock Text="Высота окна"/>
+        <Slider Name="HeightSlider" Minimum="200" Maximum="800"
+                ValueChanged="HeightSlider_ValueChanged"/>
+
+        <TextBlock Text="Время смены цвета" Margin="0,10,0,0"/>
+        <TextBox Name="TimeTextBox" KeyDown="TimeTextBox_KeyDown"/>
+
+        <TextBlock Text="Количество кнопок" Margin="0,10,0,0"/>
+        <TextBox Name="ButtonsCountTextBox"/>
+
+        <Button Content="Создать кнопки"
+                Click="CreateButtons_Click"
+                Margin="0,5,0,10"/>
+
+        <StackPanel Name="ButtonsPanel"/>
+
+    </StackPanel>
+</Window>
